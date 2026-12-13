@@ -1,0 +1,52 @@
+{
+  "saved_configs": [
+    {
+      "name": "审议式决策（默认·常规）",
+      "format": "deliberative",
+      "track": "normal",
+      "interventionMode": "smart_pause",
+      "infoGate": { "enabled": true, "p0Max": 3, "p1Max": 5, "autoResearch": true },
+      "guestPerspectives": ["frontline", "counterpart", "market", "risk"],
+      "seats": [
+        { "id": "aff_1", "label": "正方一辩", "perspective": "职业发展", "model": "sonnet" },
+        { "id": "aff_2", "label": "正方二辩", "perspective": "薪酬财务", "model": "sonnet" },
+        { "id": "neg_1", "label": "反方一辩", "perspective": "生活平衡", "model": "sonnet" },
+        { "id": "neg_2", "label": "反方二辩", "perspective": "行业与风险", "model": "sonnet" },
+        { "id": "fact_checker", "label": "事实核查员", "model": "sonnet" },
+        { "id": "judge", "count": 2, "label": "评委", "model": "opus" }
+      ]
+    },
+    {
+      "name": "快速拍板（审议式·快速）",
+      "format": "deliberative",
+      "track": "quick",
+      "interventionMode": "automatic",
+      "infoGate": { "enabled": true, "p0Max": 2, "p1Max": 3, "autoResearch": true },
+      "guestPerspectives": [],
+      "seats": [
+        { "id": "aff_1", "label": "正方一辩", "perspective": "", "model": "sonnet" },
+        { "id": "neg_1", "label": "反方一辩", "perspective": "", "model": "sonnet" },
+        { "id": "fact_checker", "label": "事实核查员", "model": "sonnet" },
+        { "id": "judge", "count": 1, "label": "评委", "model": "opus" }
+      ]
+    },
+    {
+      "name": "竞赛式对抗（分胜负·深辩）",
+      "format": "tournament",
+      "track": "deep",
+      "interventionMode": "smart_pause",
+      "infoGate": { "enabled": true, "p0Max": 3, "p1Max": 5, "autoResearch": true },
+      "guestPerspectives": ["frontline", "counterpart", "market", "risk"],
+      "seats": [
+        { "id": "aff_1", "label": "正方一辩", "perspective": "", "model": "sonnet" },
+        { "id": "aff_2", "label": "正方二辩", "perspective": "", "model": "sonnet" },
+        { "id": "aff_3", "label": "正方三辩", "perspective": "", "model": "sonnet" },
+        { "id": "neg_1", "label": "反方一辩", "perspective": "", "model": "sonnet" },
+        { "id": "neg_2", "label": "反方二辩", "perspective": "", "model": "sonnet" },
+        { "id": "neg_3", "label": "反方三辩", "perspective": "", "model": "sonnet" },
+        { "id": "fact_checker", "label": "事实核查员", "model": "sonnet" },
+        { "id": "judge", "count": 3, "label": "评委", "model": "opus" }
+      ]
+    }
+  ]
+}
